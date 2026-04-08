@@ -6,7 +6,7 @@ on:
 
 jobs:
   ecs:
-    uses: satyam0710/cicd/.github/workflows/ecs-deployment.yml@main
+    uses: priya8goyal312/cicd/.github/workflows/ecs-deployment.yml@main
     with:
       # Source Code
       checkout_ref: main
